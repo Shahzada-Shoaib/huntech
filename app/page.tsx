@@ -26,7 +26,7 @@ export default function Home() {
             <a href="#services">Services</a>
             <a href="#testimonials">Testimonials</a>
           </nav>
-          <a className="header-contact" href="#contact">Let’s talk <Arrow /></a>
+
         </div>
       </header>
       <section className="hero dark">
@@ -47,9 +47,14 @@ export default function Home() {
       <OurServices />
       <Testimonials />
 
-      <footer  id="contact">
-       
-        
+      <footer id="contact">
+        <div className="wrap footer-content">
+          <address>
+            Office 98 A/B, Second floor MM Alam Road,<br />
+            Gulberg 3, Lahore, Pakistan
+          </address>
+          <a href="mailto:contact@huntec.pk">contact@huntec.pk</a>
+        </div>
         <div className="wrap footer-base"><Brand /><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
